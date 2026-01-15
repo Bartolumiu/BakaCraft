@@ -1,0 +1,10 @@
+welcome:
+  enabled: false
+  message: "Welcome {player}!"
+  broadcast:
+    enabled: false
+    message: "{player} joined the server!"
+
+analytics:
+  enabled: false
+  utm_source: "bakacraft"

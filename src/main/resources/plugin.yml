@@ -1,4 +1,32 @@
 name: BakaCraft
-version: '0.1-SNAPSHOT'
-main: dev.bartolumiu.bakaCraft.BakaCraft
+version: '${project.version}'
+main: dev.bartolumiu.bakacraft.BakaCraft
 api-version: '1.21'
+authors:
+  - 'Bartolumiu'
+website: 'https://mangabaka.org'
+commands:
+  bakacraft:
+    description: Main command for BakaCraft
+    aliases:
+      - bc
+      - baka
+    usage: /bakacraft
+permissions:
+  bc:
+    default: op
+    description: Main permission node
+    children:
+      bc.config:
+        default: op
+        description: Configuration related permission node
+        children:
+          bc.config.reload:
+            default: op
+            description: BakaCraft config reload
+      bc.search:
+        default: true
+        description: Permission to use the search command
+      bc.view:
+        default: true
+        description: Permission to use the view command
