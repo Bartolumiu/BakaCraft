@@ -1,0 +1,4 @@
+name: BakaCraft
+version: '0.1-SNAPSHOT'
+main: dev.bartolumiu.bakaCraft.BakaCraft
+api-version: '1.21'
